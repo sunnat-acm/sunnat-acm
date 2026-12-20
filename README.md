@@ -1,54 +1,50 @@
-# 👋 Salom, men Sunnat Chorshamov
+# Hi, I'm Sunnat Chorshamov
 
-### 💻 Developer · Backend · Telegram Bots
+Backend developer from Uzbekistan focused on Go, REST APIs, developer tools, AI integrations, and automation.
 
-PHP, Python, Go, MySQL, JavaScript va Telegram Bot API bilan ishlayman.
+## About Me
 
-Men web tizimlar, REST API, Telegram botlar va avtomatlashtirish loyihalarini yaratishga qiziqaman.
+- Building reliable backend services and open-source tools
+- Primary language: **Go (Golang)**
+- Working with: PHP, Python, JavaScript, SQL, MySQL, and Telegram Bot APIs
+- Interested in API engineering, cloud-native systems, automation, and AI
+- Website: https://chorshamov.uz
 
-🌐 [chorshamov.uz](https://chorshamov.uz)
+## Tech Stack
 
----
-
-## 🛠️ Texnologiyalar
-
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
----
+## Featured Go Projects
 
-## 🚀 Yo‘nalishlar
+- [go-ai-chat-api](https://github.com/sunnat-acm/go-ai-chat-api) - Provider-ready AI chat API
+- [go-analytics-api](https://github.com/sunnat-acm/go-analytics-api) - Event collection and analytics API
+- [go-api-monitor](https://github.com/sunnat-acm/go-api-monitor) - Configurable HTTP endpoint monitor
+- [go-country-api](https://github.com/sunnat-acm/go-country-api) - REST Countries-backed information API
+- [go-crypto-tracker](https://github.com/sunnat-acm/go-crypto-tracker) - CoinGecko-backed cryptocurrency tracker
+- [go-currency-api](https://github.com/sunnat-acm/go-currency-api) - Frankfurter-backed currency converter
+- [go-developer-toolkit](https://github.com/sunnat-acm/go-developer-toolkit) - Developer utility HTTP API
+- [go-file-converter](https://github.com/sunnat-acm/go-file-converter) - Text encoding and hashing utilities
+- [go-github-analyzer](https://github.com/sunnat-acm/go-github-analyzer) - GitHub repository insights API
+- [go-ip-geolocation](https://github.com/sunnat-acm/go-ip-geolocation) - IP geolocation API
 
-- 🤖 Telegram botlar
-- 🌐 Web tizimlar
-- 🔌 REST API
-- 🗄️ MySQL
-- ⚙️ Backend development
-- 🧠 AI & Automation
+## GitHub Statistics
 
----
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sunnat-acm&show_icons=true&theme=tokyonight)
 
-## 🔗 Bog‘lanish
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sunnat-acm&layout=compact&theme=tokyonight)
 
-[![Telegram](https://img.shields.io/badge/Telegram-@sunnat__acm-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/sunnat_acm)
+## Open Source
 
-[![Instagram](https://img.shields.io/badge/Instagram-@sunnat__acm-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/sunnat_acm)
+I create small, focused projects with clean APIs, tests, CI workflows, documentation, and MIT licenses.
 
+## Contact
 
-
-[![Website](https://img.shields.io/badge/Website-chorshamov.uz-8AAC62?style=for-the-badge&logo=googlechrome&logoColor=white)](https://chorshamov.uz)
-
----
-
-> 💡 Programming is a way to turn ideas into reality.
+- [Website](https://chorshamov.uz)
+- [Telegram](https://t.me/sunnat_acm)
+- [Instagram](https://instagram.com/sunnat_acm)
 
 **© 2026 Sunnat Chorshamov**
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
-</picture>
