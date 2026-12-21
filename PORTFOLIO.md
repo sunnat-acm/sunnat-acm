@@ -3,6 +3,19 @@
 This is the source of truth for planned and published projects. Check it before
 starting work to avoid duplicate repository names or project concepts.
 
+## Long-term target: 500+ public repositories
+
+- Current account inventory: 13 public repositories and 1 private repository.
+- Current project roadmap: 22 Go projects, 75 Python/PHP/Node.js projects, and
+  200 Claude Skills/AI projects.
+- Ten of the Go projects are already public; completing the current roadmap
+  would bring the account to approximately 300 public repositories.
+- Add at least 200 more distinct project concepts to reach 500. Continue in
+  five-repository batches and count only published, tested, functional projects.
+- The current session's GitHub App has returned 403 when creating additional
+  public repositories. This is a session token limitation, not evidence about
+  the account owner's own GitHub permissions.
+
 ## Current Go portfolio (22 projects)
 
 | Repository | Focus | Status |
