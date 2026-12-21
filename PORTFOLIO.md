@@ -36,6 +36,15 @@ Only the 10 marked published were verified on GitHub. Creation of the remaining
 (GitHub API returns 403). Do not mark the remaining projects published until
 their code is pushed and verified.
 
+## Claude Skills and AI portfolio
+
+The separate [AI-ROADMAP-200.md](AI-ROADMAP-200.md) tracks 100 Claude-compatible
+skills and 100 AI applications in 40 batches of five. The first five original
+skill packages are implemented locally and their Python tests pass. They are
+not published because the current GitHub App repository-creation permission
+returns 403. The roadmap is informed by popular open-source themes; no project
+code is copied.
+
 ## Next 75 projects
 
 Implement and publish in batches of five. Each project must have its own design,
