@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="220" viewBox="0 0 1000 220" role="img" aria-labelledby="title desc">
+  <title id="title">Local developer utility architecture</title>
+  <desc id="desc">A client submits text to a Go utility API that validates the requested operation and returns encoded or hashed output.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto">
+      <path d="M0 0v6l9-3z" fill="#8aac62"/>
+    </marker>
+  </defs>
+  <rect width="1000" height="220" rx="14" fill="#0d1117"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif">
+    <rect x="48" y="65" width="210" height="90" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <text x="153" y="101" fill="#f0f6fc" font-size="18" font-weight="700" text-anchor="middle">Client</text>
+    <text x="153" y="128" fill="#9da7b3" font-size="13" text-anchor="middle">JSON request · text</text>
+    <rect x="365" y="52" width="260" height="116" rx="12" fill="#17231c" stroke="#8aac62" stroke-width="2"/>
+    <text x="495" y="91" fill="#f0f6fc" font-size="18" font-weight="700" text-anchor="middle">Go Utility API</text>
+    <text x="495" y="117" fill="#b6d38e" font-size="13" text-anchor="middle">validate input · select operation</text>
+    <text x="495" y="142" fill="#9da7b3" font-size="12" text-anchor="middle">Base64 / SHA-256 · stdlib</text>
+    <rect x="735" y="65" width="215" height="90" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.5"/>
+    <text x="842" y="101" fill="#f0f6fc" font-size="18" font-weight="700" text-anchor="middle">JSON Result</text>
+    <text x="842" y="128" fill="#9da7b3" font-size="13" text-anchor="middle">result · HTTP status</text>
+    <path d="M258 98h100" stroke="#8aac62" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M625 98h100" stroke="#8aac62" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M735 137H635" stroke="#8aac62" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <path d="M365 137H268" stroke="#8aac62" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrow)"/>
+    <text x="308" y="87" fill="#b6d38e" font-size="11" text-anchor="middle">request</text>
+    <text x="680" y="87" fill="#b6d38e" font-size="11" text-anchor="middle">response</text>
+  </g>
+</svg>

@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sunnat Chorshamov — Backend Developer</title>
+  <desc id="desc">A dark developer banner with sage green accents and a backend engineering theme.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d1117"/>
+      <stop offset="0.58" stop-color="#111a17"/>
+      <stop offset="1" stop-color="#17231c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8aac62" stop-opacity="0.18"/>
+      <stop offset="1" stop-color="#8aac62" stop-opacity="0.02"/>
+    </linearGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0H0V36" fill="none" stroke="#8aac62" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="320" rx="18" fill="url(#background)"/>
+  <rect width="1200" height="320" rx="18" fill="url(#grid)"/>
+  <path d="M690 0h510v320H520c120-66 152-171 170-320Z" fill="url(#accent)"/>
+  <path d="M876 0v320M930 0v320M984 0v320M1038 0v320M1092 0v320M1146 0v320" stroke="#8aac62" stroke-opacity="0.12"/>
+  <path d="M820 54h300M790 90h360M770 126h400M760 162h380M780 198h340M810 234h280" stroke="#8aac62" stroke-opacity="0.1"/>
+  <circle cx="1000" cy="158" r="118" fill="none" stroke="#8aac62" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="1000" cy="158" r="88" fill="none" stroke="#8aac62" stroke-opacity="0.23" stroke-width="1.5"/>
+  <circle cx="1000" cy="158" r="5" fill="#8aac62"/>
+  <path d="M960 144l-15 14 15 14M1040 144l15 14-15 14M1018 136l-36 44" fill="none" stroke="#b6d38e" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  <rect x="64" y="52" width="44" height="3" rx="1.5" fill="#8aac62"/>
+  <text x="64" y="139" fill="#f0f6fc" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" letter-spacing="-1">Sunnat Chorshamov</text>
+  <text x="66" y="184" fill="#b6d38e" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="21" font-weight="600" letter-spacing="2">BACKEND DEVELOPER  /  GO ENGINEER</text>
+  <text x="66" y="226" fill="#c9d1d9" font-family="Inter,Segoe UI,Arial,sans-serif" font-size="17">REST APIs · Open Source · Developer Tools</text>
+  <text x="66" y="275" fill="#8aac62" font-family="ui-monospace,SFMono-Regular,Consolas,monospace" font-size="14">UZBEKISTAN  ·  CHORSHAMOV.UZ</text>
+  <rect x="64" y="293" width="174" height="3" rx="1.5" fill="#8aac62" opacity="0.8"/>
+</svg>

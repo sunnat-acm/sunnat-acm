@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="174" viewBox="0 0 1000 174" role="img" aria-labelledby="title desc">
+  <title id="title">Technology stack</title>
+  <desc id="desc">Go, REST APIs, Python, PHP, Node.js, PostgreSQL, MySQL, SQLite, Redis, Docker, Linux, and GitHub Actions.</desc>
+  <rect width="1000" height="174" rx="14" fill="#0d1117"/>
+  <g font-family="Inter,Segoe UI,Arial,sans-serif" font-size="15" font-weight="600" fill="#c9d1d9">
+    <g transform="translate(24 22)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="12" text-anchor="middle">Go</text><text x="52" y="32">Go</text></g>
+    <g transform="translate(184 22)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="10" text-anchor="middle">API</text><text x="52" y="32">REST APIs</text></g>
+    <g transform="translate(344 22)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="11" text-anchor="middle">Py</text><text x="52" y="32">Python</text></g>
+    <g transform="translate(504 22)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="10" text-anchor="middle">PHP</text><text x="52" y="32">PHP</text></g>
+    <g transform="translate(664 22)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">JS</text><text x="52" y="32">Node.js</text></g>
+    <g transform="translate(824 22)"><rect width="152" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">PG</text><text x="52" y="32">PostgreSQL</text></g>
+    <g transform="translate(24 98)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="8" text-anchor="middle">SQL</text><text x="52" y="32">MySQL</text></g>
+    <g transform="translate(184 98)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="8" text-anchor="middle">DB</text><text x="52" y="32">SQLite</text></g>
+    <g transform="translate(344 98)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">R</text><text x="52" y="32">Redis</text></g>
+    <g transform="translate(504 98)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">D</text><text x="52" y="32">Docker</text></g>
+    <g transform="translate(664 98)"><rect width="145" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">OS</text><text x="52" y="32">Linux</text></g>
+    <g transform="translate(824 98)"><rect width="152" height="54" rx="10" fill="#161b22" stroke="#30363d"/><circle cx="27" cy="27" r="15" fill="#8aac62"/><text x="27" y="32" fill="#0d1117" font-size="9" text-anchor="middle">CI</text><text x="52" y="32">Actions</text></g>
+  </g>
+</svg>
