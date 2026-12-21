@@ -50,3 +50,4 @@ I create small, focused projects with clean APIs, tests, CI workflows, documenta
 **© 2026 Sunnat Chorshamov**
 
 📚 [Portfolio registry and roadmap](PORTFOLIO.md) — published projects, blocked Go repositories, and the next 75-project plan.
+- [200 Claude Skills and AI project roadmap](AI-ROADMAP-200.md) — original concepts in 40 batches of five.
