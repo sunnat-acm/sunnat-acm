@@ -6,7 +6,7 @@ import datetime as dt
 import html
 import json
 import math
-import urllib.error
+import os
 import urllib.request
 from pathlib import Path
 
@@ -16,14 +16,15 @@ COLORS = ("#161b22", "#344a31", "#4d683c", "#698b4d", "#8aac62")
 
 
 def fetch_json(url):
-    request = urllib.request.Request(
-        url,
-        headers={
-            "Accept": "application/vnd.github+json",
-            "User-Agent": "sunnat-acm-profile-cards",
-            "X-GitHub-Api-Version": "2022-11-28",
-        },
-    )
+    headers = {
+        "Accept": "application/vnd.github+json",
+        "User-Agent": "sunnat-acm-profile-cards",
+        "X-GitHub-Api-Version": "2022-11-28",
+    }
+    token = os.environ.get("GH_TOKEN")
+    if token:
+        headers["Authorization"] = f"Bearer {token}"
+    request = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(request, timeout=20) as response:
         return json.load(response)
 
