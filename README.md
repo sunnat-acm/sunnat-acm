@@ -48,3 +48,5 @@ I create small, focused projects with clean APIs, tests, CI workflows, documenta
 - [Instagram](https://instagram.com/sunnat_acm)
 
 **© 2026 Sunnat Chorshamov**
+
+📚 [Portfolio registry and roadmap](PORTFOLIO.md) — published projects, blocked Go repositories, and the next 75-project plan.
